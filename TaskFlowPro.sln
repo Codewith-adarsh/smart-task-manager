@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34316.72
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlowPro.Api", "TaskFlowPro.Api\TaskFlowPro.Api.csproj", "{API-GUID}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlowPro.Application", "TaskFlowPro.Application\TaskFlowPro.Application.csproj", "{APP-GUID}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlowPro.Domain", "TaskFlowPro.Domain\TaskFlowPro.Domain.csproj", "{DOM-GUID}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskFlowPro.Infrastructure", "TaskFlowPro.Infrastructure\TaskFlowPro.Infrastructure.csproj", "{INF-GUID}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{API-GUID}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{API-GUID}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{API-GUID}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{API-GUID}.Release|Any CPU.Build.0 = Release|Any CPU
+		{APP-GUID}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{APP-GUID}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{APP-GUID}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{APP-GUID}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DOM-GUID}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DOM-GUID}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DOM-GUID}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DOM-GUID}.Release|Any CPU.Build.0 = Release|Any CPU
+		{INF-GUID}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{INF-GUID}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{INF-GUID}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{INF-GUID}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

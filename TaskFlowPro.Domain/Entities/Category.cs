@@ -1,0 +1,13 @@
+using System.Collections.Generic;
+
+namespace TaskFlowPro.Domain.Entities
+{
+    public class Category
+    {
+        public int Id { get; set; }
+        public string Name { get; set; } = string.Empty;
+        public string Color { get; set; } = "#FFFFFF";
+
+        public ICollection<TaskItem> Tasks { get; set; } = new List<TaskItem>();
+    }
+}
